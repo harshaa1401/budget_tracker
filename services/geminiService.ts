@@ -1,20 +1,21 @@
 import { GoogleGenAI, GenerateContentResponse } from '@google/genai';
 import { Transaction } from '../types';
-const apiKey=import.meta.env.VITE_API_KEY
 
-if (apiKey) {
+const apiKey= "Temp"
+
+if (!apiKey) {
   // In a real app, you'd want to handle this more gracefully.
   // For this context, we'll alert the developer.
   console.error("API_KEY environment variable not set!");
 }
-
+console.log(apiKey)
 const ai = new GoogleGenAI({ apiKey: apiKey});
 
 export const getBudgetAdvice = async (
   query: string,
   transactions: Transaction[]
 ): Promise<string> => {
-  if (!process.env.API_KEY) {
+  if (apiKey) {
     return Promise.resolve("Error: API_KEY is not configured. Please contact support.");
   }
   

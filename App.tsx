@@ -35,10 +35,6 @@ const App: React.FC = () => {
               <h2 className="text-xl font-bold text-white mb-4">Expense Breakdown</h2>
               <BudgetChart transactions={transactions} />
             </div>
-            <div className="bg-slate-800/50 backdrop-blur-sm shadow-lg rounded-xl p-6">
-              <h2 className="text-xl font-bold text-white mb-4">Gemini Budget Helper</h2>
-              <BudgetHelper transactions={transactions} />
-            </div>
           </div>
 
         </div>
